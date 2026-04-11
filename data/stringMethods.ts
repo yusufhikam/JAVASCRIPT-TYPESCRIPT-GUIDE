@@ -1,8 +1,9 @@
-import type { SectionData } from "@/types";
+import { SectionData } from "@/types";
 
 const data: SectionData = {
   id: "string-methods",
   sectionNumber: 3,
+  category: "javascript",
   title: "String Methods",
   description:
     "String di JavaScript immutable — setiap method selalu menghasilkan string baru, tidak pernah mengubah string asli.",

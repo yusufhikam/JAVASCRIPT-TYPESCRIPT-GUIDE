@@ -3,9 +3,10 @@ import type { SectionData } from "@/types";
 const data: SectionData = {
   id: "destructuring",
   sectionNumber: 5,
+  category: "javascript",
   title: "Destructuring",
   description:
-    "Destructuring adalah syntax untuk 'unpack' nilai dari array atau object langsung ke variabel. Ini adalah fitur yang paling sering kita gunakan di React — dari useState, props, API response, sampai custom hooks.",
+    "Destructuring adalah syntax untuk 'unpack' nilai dari array atau object langsung ke variabel. Ini adalah fitur yang paling sering kamu gunakan di React — dari useState, props, API response, sampai custom hooks.",
 
   content: [
     {
@@ -88,7 +89,7 @@ const { name, isLoggedIn } = useUser(); // ambil yang dibutuhkan saja`,
       id: "array-destructure",
       title: "Array Destructuring",
       description:
-        "Mengambil elemen array berdasarkan posisi. Paling sering kita lihat di useState React dan ketika bekerja dengan API yang return array (seperti entries, split, dll).",
+        "Mengambil elemen array berdasarkan posisi. Paling sering kamu lihat di useState React dan ketika bekerja dengan API yang return array (seperti entries, split, dll).",
       examples: [
         {
           label: "Array destructuring lengkap",
@@ -139,8 +140,7 @@ const [protocol, , hostname] = "https://example.com".split("://");
       number: 1,
       title: "Destructure API Response yang Dalam",
       difficulty: "beginner",
-      description:
-        'Diberikan response dari API, extract semua nilai yang dibutuhkan menggunakan destructuring (nested, rename, default value) dalam SATU baris destructuring.\n\nkita perlu extract:\n- `id` dari user\n- `firstName` (rename dari `first_name`)\n- `email`\n- `cityName` (dari `address.city`, rename)\n- `plan` dengan default `"free"` jika subscription tidak ada',
+      description: "Diberikan response dari API, extract semua nilai yang dibutuhkan menggunakan destructuring (nested, rename, default value) dalam SATU baris destructuring.\n\nKamu perlu extract:\n- `id` dari user\n- `firstName` (rename dari `first_name`)\n- `email`\n- `cityName` (dari `address.city`, rename)\n- `plan` dengan default `\"free\"` jika subscription tidak ada",
       starterCode: `const apiResponse = {
   user: {
     id: 42,
@@ -207,8 +207,7 @@ console.log(plan);      // "free"`,
       number: 2,
       title: "Swap, Extract, dan Reorder",
       difficulty: "beginner",
-      description:
-        "Tiga soal singkat dalam satu latihan:\n\n1. **Swap** nilai dua variabel `a` dan `b` tanpa temp variable\n2. **Extract** elemen pertama dan terakhir dari array sekaligus (hint: gunakan rest untuk skip tengah-tengah, lalu ambil elemen terakhir rest)\n3. **Reorder** function yang return array `[error, data]` dan kita ingin menggunakannya sebagai `{data, error}`",
+      description: "Tiga soal singkat dalam satu latihan:\n\n1. **Swap** nilai dua variabel `a` dan `b` tanpa temp variable\n2. **Extract** elemen pertama dan terakhir dari array sekaligus (hint: gunakan rest untuk skip tengah-tengah, lalu ambil elemen terakhir rest)\n3. **Reorder** function yang return array `[error, data]` dan kamu ingin menggunakannya sebagai `{data, error}`",
       starterCode: `// 1. Swap
 let a = "hello";
 let b = "world";
@@ -269,8 +268,7 @@ if (error) {
       number: 3,
       title: "Destructuring di forEach dengan entries()",
       difficulty: "intermediate",
-      description:
-        'Gunakan `Object.entries()` dengan `forEach` dan destructuring untuk membangun string konfigurasi dalam format `KEY=VALUE` (seperti file .env), dipisah baris baru.\n\nInput: `{ DB_HOST: "localhost", DB_PORT: "5432", APP_ENV: "production" }`\nOutput: `"DB_HOST=localhost\\nDB_PORT=5432\\nAPP_ENV=production"`',
+      description: "Gunakan `Object.entries()` dengan `forEach` dan destructuring untuk membangun string konfigurasi dalam format `KEY=VALUE` (seperti file .env), dipisah baris baru.\n\nInput: `{ DB_HOST: \"localhost\", DB_PORT: \"5432\", APP_ENV: \"production\" }`\nOutput: `\"DB_HOST=localhost\\nDB_PORT=5432\\nAPP_ENV=production\"`",
       starterCode: `function toEnvFormat(config: Record<string, string>): string {
   // gunakan Object.entries + forEach/map + destructuring
 }

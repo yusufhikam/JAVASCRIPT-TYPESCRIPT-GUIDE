@@ -3,7 +3,7 @@
 export interface CodeExample {
   label?: string;
   code: string;
-  language?: "typescript" | "javascript" | "bash" | "json";
+  language?: "typescript" | "javascript" | "bash" | "json" | "tsx" | "css";
 }
 
 export interface Callout {
@@ -12,12 +12,34 @@ export interface Callout {
   content: string;
 }
 
+export interface GlossaryTerm {
+  term: string;
+  definition: string;
+  example?: string;
+}
+
+// Overview table row — used at top of each section
+export interface OverviewRow {
+  name: string; // method/concept name
+  syntax?: string; // optional: syntax hint
+  returns?: string; // what it returns
+  mutates?: boolean; // does it mutate?
+  useWhen: string; // when to use
+}
+
+export interface SectionOverview {
+  description: string;
+  rows: OverviewRow[];
+  glossary?: GlossaryTerm[];
+}
+
 export interface ContentBlock {
   id: string;
   title: string;
   description: string;
   examples: CodeExample[];
   callout?: Callout;
+  glossary?: GlossaryTerm[];
 }
 
 // ─── Exercise Types ───────────────────────────────────────────────────────────
@@ -41,28 +63,26 @@ export interface Exercise {
 
 // ─── Section Types ────────────────────────────────────────────────────────────
 
+export type SectionCategory = "javascript" | "react-nextjs" | "intro";
+
 export interface SectionData {
   id: string;
   sectionNumber: number;
   title: string;
   description: string;
+  category: SectionCategory;
+  overview?: SectionOverview; // NEW: table + glossary at top
   content: ContentBlock[];
   exercises: Exercise[];
 }
 
 // ─── Navigation Types ─────────────────────────────────────────────────────────
 
-export interface NavSubItem {
-  id: string;
-  label: string;
-}
-
 export interface NavItem {
   id: string;
   label: string;
   icon: string;
   group: string;
-  subsections?: NavSubItem[];
 }
 
 // ─── Comparison Table Types ───────────────────────────────────────────────────
@@ -73,17 +93,6 @@ export interface ComparisonRow {
   returnValue: string;
   canBreak: boolean;
   useWhen: string;
-}
-
-// ─── Store Types ──────────────────────────────────────────────────────────────
-
-export interface GuideState {
-  activeSection: string;
-  expandedExercises: Set<string>;
-  completedExercises: Set<string>;
-  setActiveSection: (id: string) => void;
-  toggleExercise: (id: string) => void;
-  markCompleted: (id: string) => void;
 }
 
 export interface cheatSheetArrayMethodReturns {

@@ -1,8 +1,9 @@
-import type { SectionData } from "@/types";
+import { SectionData } from "@/types";
 
 const data: SectionData = {
   id: "number-methods",
   sectionNumber: 8,
+  category: "javascript",
   title: "Number & Math",
   description:
     "Number methods dan Math object adalah toolkit untuk manipulasi angka. Dari formatting Rupiah, rounding, sampai kalkulasi — semua ada di sini.",
@@ -51,7 +52,8 @@ Number.isInteger(3.5);   // false`,
     {
       id: "math-methods",
       title: "Math Object",
-      description: "Built-in Math object menyediakan konstanta dan fungsi matematika.",
+      description:
+        "Built-in Math object menyediakan konstanta dan fungsi matematika.",
       examples: [
         {
           label: "Math methods yang sering dipakai",
@@ -96,7 +98,8 @@ randomInt(0, 100); // persentase`,
       number: 1,
       title: "Format Rupiah yang Robust",
       difficulty: "beginner",
-      description: "Buat fungsi `formatRupiah(amount: number, options?): string` yang memformat angka ke format Rupiah Indonesia dengan berbagai opsi.\n\nRequirements:\n- Format default: `\"Rp 1.500.000\"`\n- Dengan desimal: `\"Rp 1.500.000,50\"`\n- Singkat (abbreviated): `\"Rp 1,5 jt\"` untuk jutaan, `\"Rp 150 rb\"` untuk ribuan",
+      description:
+        'Buat fungsi `formatRupiah(amount: number, options?): string` yang memformat angka ke format Rupiah Indonesia dengan berbagai opsi.\n\nRequirements:\n- Format default: `"Rp 1.500.000"`\n- Dengan desimal: `"Rp 1.500.000,50"`\n- Singkat (abbreviated): `"Rp 1,5 jt"` untuk jutaan, `"Rp 150 rb"` untuk ribuan',
       starterCode: `type RupiahOptions = {
   showDecimals?: boolean;
   abbreviated?: boolean;

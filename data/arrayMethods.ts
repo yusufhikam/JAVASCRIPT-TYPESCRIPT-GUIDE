@@ -3,9 +3,10 @@ import type { SectionData } from "@/types";
 const data: SectionData = {
   id: "array-methods",
   sectionNumber: 2,
+  category: "javascript",
   title: "Array Methods",
   description:
-    "Array methods adalah senjata utama JS developer. Kuasai ini dan kita bisa manipulasi data apapun dengan kode yang clean, readable, dan functional.",
+    "Array methods adalah senjata utama JS developer. Kuasai ini dan kamu bisa manipulasi data apapun dengan kode yang clean, readable, dan functional.",
 
   content: [
     {
@@ -92,7 +93,7 @@ const validValues = maybeValues.filter((v): v is string => v != null);
       id: "reduce",
       title: "reduce() — Akumulasi Jadi Satu Nilai",
       description:
-        "reduce() adalah yang paling powerful sekaligus paling sering disalahgunakan. Bayangkan kita punya 'tas' (accumulator) yang kita isi sambil berjalan melewati setiap item.",
+        "reduce() adalah yang paling powerful sekaligus paling sering disalahgunakan. Bayangkan kamu punya 'tas' (accumulator) yang kamu isi sambil berjalan melewati setiap item.",
       examples: [
         {
           label: "reduce() dari sederhana ke kompleks",
@@ -140,7 +141,7 @@ const byCity = people.reduce<PersonMap>((acc, person) => {
       id: "flatmap",
       title: "flatMap() — map + flatten",
       description:
-        "flatMap() adalah shortcut dari .map(...).flat(1). Sangat berguna saat callback map menghasilkan array, dan kita ingin hasilnya diratakan satu level.",
+        "flatMap() adalah shortcut dari .map(...).flat(1). Sangat berguna saat callback map menghasilkan array, dan kamu ingin hasilnya diratakan satu level.",
       examples: [
         {
           label: "flatMap() vs map().flat()",
@@ -272,8 +273,7 @@ arr.slice(0, 5);  // [10, 20, 30, 40, 50] (copy seluruh array)`,
       number: 1,
       title: "Format Harga Cart ke Rupiah",
       difficulty: "beginner",
-      description:
-        'Diberikan array cart items, gunakan `map()` untuk menghasilkan array baru di mana setiap item memiliki field tambahan `formattedPrice` dan `subtotal` yang sudah diformat ke Rupiah.\n\nInput:\n```typescript\nconst cart = [\n  { name: "Kaos", price: 150000, qty: 2 },\n  { name: "Topi", price: 80000, qty: 1 },\n  { name: "Jaket", price: 450000, qty: 1 },\n];\n```\n\nOutput yang diharapkan setiap item: tambahkan `formattedPrice` dan `subtotal` (qty * price) dan `formattedSubtotal`.',
+      description: "Diberikan array cart items, gunakan `map()` untuk menghasilkan array baru di mana setiap item memiliki field tambahan `formattedPrice` dan `subtotal` yang sudah diformat ke Rupiah.\n\nInput:\n```typescript\nconst cart = [\n  { name: \"Kaos\", price: 150000, qty: 2 },\n  { name: \"Topi\", price: 80000, qty: 1 },\n  { name: \"Jaket\", price: 450000, qty: 1 },\n];\n```\n\nOutput yang diharapkan setiap item: tambahkan `formattedPrice` dan `subtotal` (qty * price) dan `formattedSubtotal`.",
       starterCode: `const cart = [
   { name: "Kaos", price: 150000, qty: 2 },
   { name: "Topi", price: 80000, qty: 1 },
@@ -332,8 +332,7 @@ console.log(formatRupiah(grandTotal)); // Rp 830.000`,
       number: 2,
       title: "Filter & Transform: User Aktif yang Eligible",
       difficulty: "intermediate",
-      description:
-        'Dari array users berikut, hasilkan array nama (string[]) dari user yang:\n1. Status `isActive` = true\n2. Berumur minimal 21 tahun\n3. Bukan role "banned"\n\nUrutkan hasilnya secara alphabetical.',
+      description: "Dari array users berikut, hasilkan array nama (string[]) dari user yang:\n1. Status `isActive` = true\n2. Berumur minimal 21 tahun\n3. Bukan role \"banned\"\n\nUrutkan hasilnya secara alphabetical.",
       starterCode: `type User = {
   id: number;
   name: string;
@@ -399,8 +398,7 @@ const eligibleNames2 = users
       number: 3,
       title: "Hitung Statistik Cart dengan reduce()",
       difficulty: "intermediate",
-      description:
-        "Dari array cart items, hitung dalam SATU reduce():\n- `totalItems`: total jumlah unit (sum of qty)\n- `totalPrice`: total harga (sum of price * qty)\n- `avgPrice`: rata-rata harga per item (bukan per unit)\n- `mostExpensive`: nama item termahal",
+      description: "Dari array cart items, hitung dalam SATU reduce():\n- `totalItems`: total jumlah unit (sum of qty)\n- `totalPrice`: total harga (sum of price * qty)\n- `avgPrice`: rata-rata harga per item (bukan per unit)\n- `mostExpensive`: nama item termahal",
       starterCode: `const cart = [
   { name: "Kaos",  price: 150000, qty: 3 },
   { name: "Topi",  price: 80000,  qty: 2 },
@@ -483,8 +481,7 @@ const { totalItems, totalPrice, mostExpensive } = cart.reduce(
       number: 4,
       title: "flatMap untuk Extract & Expand Data",
       difficulty: "intermediate",
-      description:
-        "Diberikan array of blog posts, setiap post punya array of tags. Hasilkan:\n1. Array semua unique tags dari semua posts (gunakan flatMap + Set)\n2. Array of objects `{ tag, count }` yang menunjukkan berapa kali setiap tag muncul, diurutkan dari yang terbanyak",
+      description: "Diberikan array of blog posts, setiap post punya array of tags. Hasilkan:\n1. Array semua unique tags dari semua posts (gunakan flatMap + Set)\n2. Array of objects `{ tag, count }` yang menunjukkan berapa kali setiap tag muncul, diurutkan dari yang terbanyak",
       starterCode: `const posts = [
   { id: 1, title: "React Basics",     tags: ["react", "javascript", "frontend"] },
   { id: 2, title: "TypeScript Guide", tags: ["typescript", "javascript"] },
@@ -549,8 +546,7 @@ console.log(tagStats);
       number: 5,
       title: "Immutable Sort — Jangan Mutate State!",
       difficulty: "beginner",
-      description:
-        'Ini adalah bug klasik di React. Kode berikut terlihat benar tapi sebenarnya mutate array asli yang harusnya immutable.\n\nIdentifikasi bug-nya dan perbaiki dengan cara yang benar:\n\n```typescript\n// Simulasi React state\nconst [products, setProducts] = useState([...]);\n\n// Handler untuk sort\nconst handleSort = (field: "name" | "price") => {\n  const sorted = products.sort((a, b) => {\n    if (field === "name") return a.name.localeCompare(b.name);\n    return a.price - b.price;\n  });\n  setProducts(sorted);\n};\n```',
+      description: "Ini adalah bug klasik di React. Kode berikut terlihat benar tapi sebenarnya mutate array asli yang harusnya immutable.\n\nIdentifikasi bug-nya dan perbaiki dengan cara yang benar:\n\n```typescript\n// Simulasi React state\nconst [products, setProducts] = useState([...]);\n\n// Handler untuk sort\nconst handleSort = (field: \"name\" | \"price\") => {\n  const sorted = products.sort((a, b) => {\n    if (field === \"name\") return a.name.localeCompare(b.name);\n    return a.price - b.price;\n  });\n  setProducts(sorted);\n};\n```",
       starterCode: `type Product = { id: number; name: string; price: number };
 
 // Simulasi state

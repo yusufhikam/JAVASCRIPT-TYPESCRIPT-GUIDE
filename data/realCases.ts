@@ -3,9 +3,10 @@ import type { SectionData } from "@/types";
 const data: SectionData = {
   id: "real-cases",
   sectionNumber: 7,
+  category: "javascript",
   title: "Real Case Problems",
   description:
-    "Masalah nyata yang kita temui saat building aplikasi. Bukan teori — ini pattern yang dipakai setiap hari oleh developer yang berpengalaman.",
+    "Masalah nyata yang kamu temui saat building aplikasi. Bukan teori — ini pattern yang dipakai setiap hari oleh developer yang berpengalaman.",
 
   content: [
     {
@@ -186,8 +187,7 @@ function normalizeUsers(apiUsers: ApiUser[]): UIUser[] {
       number: 1,
       title: "Implementasi Simple Search Engine",
       difficulty: "intermediate",
-      description:
-        "Buat fungsi `searchProducts(products, query, fields)` yang memfilter produk berdasarkan query string. Search harus:\n- Case-insensitive\n- Mencari di multiple fields yang ditentukan\n- Return produk yang cocok di SALAH SATU field (OR, bukan AND)\n- Trim query sebelum search",
+      description: "Buat fungsi `searchProducts(products, query, fields)` yang memfilter produk berdasarkan query string. Search harus:\n- Case-insensitive\n- Mencari di multiple fields yang ditentukan\n- Return produk yang cocok di SALAH SATU field (OR, bukan AND)\n- Trim query sebelum search",
       starterCode: `type Product = {
   id: number;
   name: string;
@@ -275,8 +275,7 @@ console.log(searchProducts(products, "dev", ["description", "tags"]));
       number: 2,
       title: "Kalkulasi Statistik Array",
       difficulty: "intermediate",
-      description:
-        "Buat fungsi `calculateStats(numbers: number[]): Stats` yang mengembalikan statistik lengkap dari array angka dalam SATU pass (satu reduce, bukan multiple passes).\n\nStats yang dibutuhkan:\n- `min`, `max`\n- `sum`, `avg` (average/rata-rata)\n- `count` (panjang array)\n- `median` (nilai tengah)",
+      description: "Buat fungsi `calculateStats(numbers: number[]): Stats` yang mengembalikan statistik lengkap dari array angka dalam SATU pass (satu reduce, bukan multiple passes).\n\nStats yang dibutuhkan:\n- `min`, `max`\n- `sum`, `avg` (average/rata-rata)\n- `count` (panjang array)\n- `median` (nilai tengah)",
       starterCode: `type Stats = {
   min: number;
   max: number;
@@ -350,8 +349,7 @@ console.log(calculateStats([1, 2, 3, 4]));
       number: 3,
       title: "Method Chaining Pipeline — Produk Terfeatured",
       difficulty: "advanced",
-      description:
-        "Buat fungsi `getFeaturedProducts(products, options)` yang menerapkan pipeline filtering, sorting, dan transformasi dalam satu method chain yang readable.\n\nRequirements:\n- Filter berdasarkan category (opsional)\n- Filter hanya yang stoknya > 0\n- Filter rating >= minRating (default 4.0)\n- Sort berdasarkan sortBy field (rating atau price)\n- Limit jumlah hasil\n- Transform ke UIProduct format",
+      description: "Buat fungsi `getFeaturedProducts(products, options)` yang menerapkan pipeline filtering, sorting, dan transformasi dalam satu method chain yang readable.\n\nRequirements:\n- Filter berdasarkan category (opsional)\n- Filter hanya yang stoknya > 0\n- Filter rating >= minRating (default 4.0)\n- Sort berdasarkan sortBy field (rating atau price)\n- Limit jumlah hasil\n- Transform ke UIProduct format",
       starterCode: `type Product = {
   id: number;
   name: string;

@@ -1,57 +1,50 @@
-import type { NavItem } from "@/types";
+import { NavItem } from "@/types";
 
 export const NAV_ITEMS: NavItem[] = [
+  // ── Intro ──
+  {
+    id: "intro",
+    label: "Mental Model",
+    icon: "🧠",
+    group: "Mulai di Sini",
+  },
+  // ── JavaScript Fundamentals ──
   {
     id: "looping",
     label: "Looping & Iteration",
     icon: "🔁",
-    group: "Dasar",
-    subsections: [
-      { id: "for-basic", label: "for, while, do...while" },
-      { id: "for-of-in", label: "for...of vs for...in" },
-      { id: "foreach-map", label: "forEach vs map" },
-    ],
+    group: "JavaScript Dasar",
   },
   {
     id: "array-methods",
     label: "Array Methods",
     icon: "📦",
-    group: "Array & Iterasi",
-    subsections: [
-      { id: "map", label: "map()" },
-      { id: "filter", label: "filter()" },
-      { id: "reduce", label: "reduce()" },
-      { id: "flatmap", label: "flatMap()" },
-      { id: "find-some-every", label: "find / some / every" },
-    ],
+    group: "JavaScript Dasar",
   },
   {
     id: "string-methods",
     label: "String Methods",
     icon: "🔤",
-    group: "Built-in Methods",
+    group: "JavaScript Dasar",
   },
   {
     id: "object-methods",
     label: "Object Methods",
     icon: "🗂️",
-    group: "Built-in Methods",
+    group: "JavaScript Dasar",
   },
   {
     id: "number-methods",
     label: "Number & Math",
     icon: "🔢",
-    group: "Built-in Methods",
+    group: "JavaScript Dasar",
   },
+  // ── Modern JS/TS ──
   {
     id: "destructuring",
     label: "Destructuring",
     icon: "📤",
     group: "Modern JS/TS",
-    subsections: [
-      { id: "object-destructure", label: "Object Destructuring" },
-      { id: "array-destructure", label: "Array Destructuring" },
-    ],
   },
   {
     id: "spread-rest",
@@ -59,29 +52,49 @@ export const NAV_ITEMS: NavItem[] = [
     icon: "✨",
     group: "Modern JS/TS",
   },
+  // ── Real World ──
   {
     id: "real-cases",
     label: "Real Case Problems",
     icon: "⚡",
     group: "Real World",
-    subsections: [
-      { id: "rc-minmax", label: "Min / Max" },
-      { id: "rc-unique", label: "Hapus Duplikat" },
-      { id: "rc-group", label: "Group by Key" },
-      { id: "rc-transform", label: "Transform API" },
-    ],
   },
   {
     id: "cheat-sheet",
     label: "Cheat Sheet",
     icon: "📋",
-    group: "Referensi",
+    group: "Real World",
   },
   {
     id: "quick-decision",
     label: "Decision Guide",
     icon: "🗺️",
-    group: "Referensi",
+    group: "Real World",
+  },
+  // ── React & Next.js ──
+  {
+    id: "react-clean-code",
+    label: "Clean Code",
+    icon: "🧹",
+    group: "React & Next.js",
+  },
+  {
+    id: "react-performance",
+    label: "Performance",
+    icon: "⚡",
+    group: "React & Next.js",
+  },
+  {
+    id: "react-seo",
+    label: "SEO",
+    icon: "🔍",
+    group: "React & Next.js",
+  },
+  {
+    id: "react-code-smells",
+    label: "Code Smells",
+    icon: "🚨",
+    group: "React & Next.js",
   },
 ];
 

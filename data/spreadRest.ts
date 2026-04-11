@@ -1,8 +1,9 @@
-import type { SectionData } from "@/types";
+import { SectionData } from "@/types";
 
 const data: SectionData = {
   id: "spread-rest",
   sectionNumber: 6,
+  category: "javascript",
   title: "Spread & Rest Operator",
   description:
     "Keduanya menggunakan '...' (tiga titik) tapi tujuannya berlawanan: Spread = menyebar/expand, Rest = mengumpulkan. Memahami perbedaan konteksnya adalah kunci.",
@@ -137,7 +138,8 @@ function Component({ className, children, ...props }: React.HTMLAttributes<HTMLD
       number: 1,
       title: "Immutable State Update untuk React",
       difficulty: "beginner",
-      description: "Simulasikan update state di React tanpa mutate. Diberikan state dan action, hasilkan state baru yang correct menggunakan spread.\n\nIni adalah pola yang WAJIB dikuasai sebelum bekerja dengan React atau Redux.",
+      description:
+        "Simulasikan update state di React tanpa mutate. Diberikan state dan action, hasilkan state baru yang correct menggunakan spread.\n\nIni adalah pola yang WAJIB dikuasai sebelum bekerja dengan React atau Redux.",
       starterCode: `type AppState = {
   user: {
     name: string;
@@ -245,7 +247,8 @@ const state4: AppState = { ...state, isLoading: true };`,
       number: 2,
       title: "Fungsi Logger dengan Rest Parameters",
       difficulty: "beginner",
-      description: "Buat fungsi `createLogger(prefix: string)` yang return sebuah logger object dengan method `info`, `warn`, dan `error`. Setiap method menerima jumlah argument tidak terbatas.\n\nFormat output: `[PREFIX][LEVEL] message1 message2 ...`\nContoh: `[APP][INFO] Server started on port 3000`",
+      description:
+        "Buat fungsi `createLogger(prefix: string)` yang return sebuah logger object dengan method `info`, `warn`, dan `error`. Setiap method menerima jumlah argument tidak terbatas.\n\nFormat output: `[PREFIX][LEVEL] message1 message2 ...`\nContoh: `[APP][INFO] Server started on port 3000`",
       starterCode: `function createLogger(prefix: string) {
   // return object dengan method info, warn, error
   // setiap method pakai rest parameter
@@ -311,7 +314,8 @@ function createTypedLogger(prefix: string) {
       number: 3,
       title: "Merge Array Unik dari Multiple Sources",
       difficulty: "intermediate",
-      description: "Buat fungsi `mergeUnique<T>(...arrays: T[][]): T[]` yang menggabungkan multiple arrays dan menghapus duplikat. Juga buat versi yang menerima custom equality check untuk object arrays.",
+      description:
+        "Buat fungsi `mergeUnique<T>(...arrays: T[][]): T[]` yang menggabungkan multiple arrays dan menghapus duplikat. Juga buat versi yang menerima custom equality check untuk object arrays.",
       starterCode: `// Merge primitive arrays (hapus duplikat)
 function mergeUnique<T>(...arrays: T[][]): T[] {
   // tuliskan solusimu

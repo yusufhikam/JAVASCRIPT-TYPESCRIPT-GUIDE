@@ -3,17 +3,18 @@ import type { SectionData } from "@/types";
 const data: SectionData = {
   id: "looping",
   sectionNumber: 1,
+  category: "javascript",
   title: "Looping & Iteration",
   description:
-    "Loop adalah cara kita menjalankan blok kode berulang kali. Di JavaScript ada banyak cara — memilih yang tepat tergantung konteks dan tujuannya.",
+    "Loop adalah cara kamu menjalankan blok kode berulang kali. Di JavaScript ada banyak cara — memilih yang tepat tergantung konteks dan tujuannya.",
 
   // ─── Content Blocks ────────────────────────────────────────────────────────
   content: [
     {
       id: "for-basic",
-      title: `for — The Classic`,
+      title: "for — The Classic",
       description:
-        "Paling fleksibel karena kita punya kontrol penuh atas: inisialisasi variabel, kondisi berhenti, dan langkah tiap iterasi. Gunakan saat butuh index, loop mundur, atau step non-1.",
+        "Paling fleksibel karena kamu punya kontrol penuh atas: inisialisasi variabel, kondisi berhenti, dan langkah tiap iterasi. Gunakan saat butuh index, loop mundur, atau step non-1.",
       examples: [
         {
           label: "Syntax dasar for loop",
@@ -51,7 +52,7 @@ for (let i = 0; i < fruits.length; i++) {
       id: "while-dowhile",
       title: "while & do...while",
       description:
-        "Gunakan while saat kita tidak tahu pasti berapa kali loop berjalan — hanya tahu kapan berhenti. do...while menjamin minimal 1x eksekusi, cocok untuk skenario 'coba dulu, cek belakangan'.",
+        "Gunakan while saat kamu tidak tahu pasti berapa kali loop berjalan — hanya tahu kapan berhenti. do...while menjamin minimal 1x eksekusi, cocok untuk skenario 'coba dulu, cek belakangan'.",
       examples: [
         {
           label: "while vs do...while",
@@ -203,8 +204,7 @@ const withIndex = numbers.map((n, i) => \`[\${i}]: \${n}\`);
       number: 1,
       title: "Cetak Deret Fibonacci",
       difficulty: "beginner",
-      description:
-        "Buat fungsi `fibonacci(n: number): number[]` yang mengembalikan array berisi deret Fibonacci sebanyak `n` angka.\n\nContoh: `fibonacci(7)` → `[0, 1, 1, 2, 3, 5, 8]`\n\nGunakan `while` loop karena kita tahu kapan harus berhenti, bukan berapa langkahnya.",
+      description: "Buat fungsi `fibonacci(n: number): number[]` yang mengembalikan array berisi deret Fibonacci sebanyak `n` angka.\n\nContoh: `fibonacci(7)` → `[0, 1, 1, 2, 3, 5, 8]`\n\nGunakan `while` loop karena kita tahu kapan harus berhenti, bukan berapa langkahnya.",
       starterCode: `function fibonacci(n: number): number[] {
   // tuliskan solusimu di sini
 }
@@ -244,8 +244,7 @@ console.log(fibonacci(0)); // []`,
       number: 2,
       title: "Loop Array dengan Index Terbalik",
       difficulty: "beginner",
-      description:
-        'Diberikan array of strings, cetak setiap item dalam format `"[N dari M] item"` dimana N adalah nomor urut dari belakang (mulai 1) dan M adalah total item.\n\nInput: `["apple", "banana", "mango"]`\nOutput:\n```\n[3 dari 3] apple\n[2 dari 3] banana\n[1 dari 3] mango\n```\n\nGunakan `for` biasa karena butuh kontrol index.',
+      description: "Diberikan array of strings, cetak setiap item dalam format `\"[N dari M] item\"` dimana N adalah nomor urut dari belakang (mulai 1) dan M adalah total item.\n\nInput: `[\"apple\", \"banana\", \"mango\"]`\nOutput:\n```\n[3 dari 3] apple\n[2 dari 3] banana\n[1 dari 3] mango\n```\n\nGunakan `for` biasa karena butuh kontrol index.",
       starterCode: `function printReversed(items: string[]): void {
   // tuliskan solusimu di sini
 }
@@ -271,7 +270,7 @@ printReversed(["apple", "banana", "mango"]);
         bestPractices: [
           "Cache items.length ke variabel sebelum loop untuk menghindari re-evaluation",
           "Gunakan for biasa saat butuh index yang dimanipulasi (bukan hanya dibaca)",
-          "Template literal jauh lebih bersih dari string concatenation dengan +",
+          "Template literal jauh lebih bersih dari string concatenation dengan +"
         ],
       },
     },
@@ -280,8 +279,7 @@ printReversed(["apple", "banana", "mango"]);
       number: 3,
       title: "Hitung Total Karakter dengan for...of",
       difficulty: "beginner",
-      description:
-        'Buat fungsi `totalChars(words: string[]): number` yang menghitung jumlah total karakter dari semua kata dalam array, mengabaikan spasi.\n\nInput: `["hello", "world", "foo"]`  \nOutput: `13` (5 + 5 + 3)\n\nGunakan `for...of` karena kita tidak butuh index, hanya nilai tiap item.',
+      description: "Buat fungsi `totalChars(words: string[]): number` yang menghitung jumlah total karakter dari semua kata dalam array, mengabaikan spasi.\n\nInput: `[\"hello\", \"world\", \"foo\"]`  \nOutput: `13` (5 + 5 + 3)\n\nGunakan `for...of` karena kamu tidak butuh index, hanya nilai tiap item.",
       starterCode: `function totalChars(words: string[]): number {
   // tuliskan solusimu di sini
 }
@@ -303,7 +301,7 @@ console.log(totalChars(["hello", "world", "foo"]));   // 13
 console.log(totalChars(["  hi  ", "there"]));          // 7 (trim hapus spasi)
 console.log(totalChars([]));                            // 0`,
         explanation:
-          "for...of lebih bersih dari for biasa saat kita tidak butuh index — langsung dapat nilai word, tidak perlu words[i]. Kita juga tambahkan .trim() untuk handle kata dengan spasi di pinggir.",
+          "for...of lebih bersih dari for biasa saat kamu tidak butuh index — langsung dapat nilai word, tidak perlu words[i]. Kita juga tambahkan .trim() untuk handle kata dengan spasi di pinggir.",
         bestPractices: [
           "Pilih for...of atas for biasa saat tidak butuh index — lebih readable",
           "Selalu handle edge case array kosong — return 0, bukan undefined",
@@ -316,8 +314,7 @@ console.log(totalChars([]));                            // 0`,
       number: 4,
       title: "Bedakan forEach vs map — Jangan Sampai Tertukar!",
       difficulty: "intermediate",
-      description:
-        "Berikut adalah kode yang SALAH. Developer menggunakan `forEach` padahal ingin menghasilkan array baru. Perbaiki kode tersebut dan jelaskan mengapa ini salah.\n\n```typescript\nconst prices = [100000, 250000, 75000, 180000];\n\n// Tambah PPN 11% ke semua harga\nconst withTax = prices.forEach((price) => price * 1.11);\n\nconsole.log(withTax); // undefined ← ini bug!\n```\n\nJuga: dari array products berikut, gunakan cara yang BENAR untuk mengambil hanya nama produk yang harganya di atas 100000.",
+      description: "Berikut adalah kode yang SALAH. Developer menggunakan `forEach` padahal ingin menghasilkan array baru. Perbaiki kode tersebut dan jelaskan mengapa ini salah.\n\n```typescript\nconst prices = [100000, 250000, 75000, 180000];\n\n// Tambah PPN 11% ke semua harga\nconst withTax = prices.forEach((price) => price * 1.11);\n\nconsole.log(withTax); // undefined ← ini bug!\n```\n\nJuga: dari array products berikut, gunakan cara yang BENAR untuk mengambil hanya nama produk yang harganya di atas 100000.",
       starterCode: `const prices = [100000, 250000, 75000, 180000];
 const products = [
   { name: "Kaos", price: 90000 },
@@ -351,7 +348,7 @@ const expensiveNames = products
 console.log(expensiveNames); // ["Celana", "Jaket"]
 
 // Kapan forEach memang tepat:
-// Saat kita hanya ingin efek samping, BUKAN hasil baru
+// Saat kamu hanya ingin efek samping, BUKAN hasil baru
 withTax.forEach((price) => {
   console.log(\`Rp \${price.toLocaleString("id-ID")}\`);
 });`,

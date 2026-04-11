@@ -1,18 +1,19 @@
-import type { SectionData } from "@/types";
+import { SectionData } from "@/types";
 
 const data: SectionData = {
   id: "object-methods",
   sectionNumber: 4,
+  category: "javascript",
   title: "Object Methods",
   description:
-    "Object.keys(), values(), entries(), dan fromEntries() adalah tools utama untuk mengiterasi dan mentransformasi object. Kuasai keempatnya dan kita bisa memanipulasi data dari API dengan mudah.",
+    "Object.keys(), values(), entries(), dan fromEntries() adalah tools utama untuk mengiterasi dan mentransformasi object. Kuasai keempatnya dan kamu bisa memanipulasi data dari API dengan mudah.",
 
   content: [
     {
       id: "object-iteration",
       title: "Keys, Values, Entries — Mengiterasi Object",
       description:
-        "Tiga method ini mengubah object menjadi array sehingga kita bisa menggunakan semua array methods (map, filter, reduce) pada object.",
+        "Tiga method ini mengubah object menjadi array sehingga kamu bisa menggunakan semua array methods (map, filter, reduce) pada object.",
       examples: [
         {
           label: "Object.keys, values, entries",
