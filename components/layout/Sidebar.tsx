@@ -128,7 +128,7 @@ export function Sidebar() {
                     </button>
 
                     {/* Subsections — only show if active */}
-                    {isActive && item.subsections && (
+                    {/* {isActive && item.group && (
                       <div className="pl-10 pb-1">
                         {item.subsections.map((sub) => (
                           <button
@@ -149,7 +149,7 @@ export function Sidebar() {
                           </button>
                         ))}
                       </div>
-                    )}
+                    )} */}
                   </div>
                 );
               })}
